@@ -1,4 +1,4 @@
-
+day 2
 # Data Analytics Life Cycle
 
 ## 1. Introduction
